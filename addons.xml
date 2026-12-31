@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.stream_movies_cz_sk"
+       name="Stream Movies/Series CZ/SK Repository"
+       version="1.0.0"
+       provider-name="Martin">
+    <extension point="xbmc.addon.repository" name="Stream Movies/Series CZ/SK Repository">
+        <dir>
+            <info compressed="false">https://HopewCorp.github.io/kodi-repo/addons.xml</info>
+            <checksum>https://HopewCorp.github.io/kodi-repo/addons.xml.md5</checksum>
+            <datadir zip="true">https://HopewCorp.github.io/kodi-repo/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Repozitár pre doplnok Stream Movies/Series CZ/SK</summary>
+        <description>Automatické aktualizácie doplnku Stream Movies/Series CZ/SK.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.stream_movies_cz_sk"
+       name="Stream Movies/Series CZ/SK"
+       version="1.2.0"
+       provider-name="Martin">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.requests" version="2.31.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary>Stream Movies/Series CZ/SK</summary>
+        <description>Prehľadávanie filmov a seriálov s prehrávaním cez Webshare.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+</addons>
